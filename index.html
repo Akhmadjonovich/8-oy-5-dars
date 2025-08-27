@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <header>
+      <h1>devfinder</h1>
+      <img src="/public/dark.svg" alt="">
+    </header>
+    <form action="">
+      <img src="/public/lupa.svg" alt="">
+      <input type="text" id="input" placeholder="Search GitHub username…" />
+      <button id="schBtn">Search</button>
+    </form>
+    <main>
+      <div>
+        <img width="200px" src="/public/avatar.png" alt="">
+      </div>
+      <div class="main_right">
+        <div class="mr_pr">
+          <div>
+            <img width="0" src="/public/avatar.png" alt="">
+            <!-- bu boshida yoq boladi -->
+          </div>
+          <div class="profil_info">
+            <div>
+              <h3><span id="name"></span></h3>
+              <p><span id="userName"></span></p>
+            </div>
+              
+            <div>
+              <p>Joined at  <span id="joinedAt"></span></p>
+            </div>
+          </div>
+
+        </div>
+        <p class="bio">bio: <span id="bio"></span></p>
+        <div class="stats">
+          <div class="stat">
+            <p class="label">Repos</p>
+            <p class="value" id="repos"></p>
+          </div>
+          <div class="stat">
+            <p class="label">Followers</p>
+            <p class="value" id="followers"></p>
+          </div>
+          <div class="stat">
+            <p class="label">Following</p>
+            <p class="value">0</p>
+          </div>
+        </div>
+        
+        <div class="info-box">
+          <div class="info-item" ><img src="/public/location.svg" alt=""> <span id="location"></span></div>
+          <div class="info-item not-available"><img src="/public/twitter.svg" alt=""> Not Available</div>
+          <div class="info-item">🔗 <a href="https://t.me/Akhrorbek_blog" target="_blank" id="blog"></a></div>
+          <div class="info-item" >🏢 <p id="company"></p></div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
